@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body{
+    background-color: rgb(29, 77, 93);
+    color: lightgreen;
+    font-size: 27px;
+}
+
+h1{
+    padding: 2rem;
+}
+
+.github {
+    text-decoration: none;
+    color: lavenderblush;
+    background-color: rgb(58, 164, 159);
+    display: inline-block;
+    width: 20;
+    height: 20;
+    border-radius: 15px;
+    display: block;
+    max-width: 10rem;
+    margin: 0 auto;   
+}
