@@ -27,3 +27,16 @@ h1{
     max-width: 10rem;
     margin: 0 auto;   
 }
+
+.insta {
+        text-decoration: none;
+    color: lavenderblush;
+    background-color: rgb(58, 164, 159);
+    display: inline-block;
+    width: 20;
+    height: 20;
+    border-radius: 15px;
+    display: block;
+    max-width: 10rem;
+    margin: 0 auto;   
+}
